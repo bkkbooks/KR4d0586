@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4d0586/WYG/v1/juan/11
+seq: 11
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 竹
+  hash: sha256:0ede0734dd4ab09cf1b13bf70f523dfa0c2055bcdb94830bfdd2ecce2832dcc2
+metadata:
+  title: 鐵崖先生古樂府
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 16:32:37.749085'
+  source:
+    repository: kanripo
+    path: KR4d0586/KR4d0586_011.txt
+hash: sha256:1abc68de0118847d97ba0c6b56766609a5549f3674ece3bbcd3c6d336f85af70

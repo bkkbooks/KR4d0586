@@ -1,0 +1,226 @@
+canonical_identifier: bkk:krp/KR4d0586/SBCK/v1
+canonical_location: https://kanripo.org/bkk/KR4d0586/SBCK/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 鐵崖先生古樂府
+  date: '2015-09-11 16:32:37.749085'
+  source:
+    repository: kanripo
+    path: KR4d0586
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0586_000-SBCK.yaml, hash: 'sha256:85802c8ceb75e2b3a01eba1de4a359438c29243efbfb9edb93a255eb9465be81'}
+  - {seq: 1, filename: KR4d0586_001-SBCK.yaml, hash: 'sha256:fa7fcdcc273d06395626b144e9fb811039624f59182a73de4c819c0ec3d76fb3'}
+  - {seq: 2, filename: KR4d0586_002-SBCK.yaml, hash: 'sha256:d7887b53b6d6277fed24dead015e15b4e8422806f4fb4a924faf56abaae6aeb1'}
+  - {seq: 3, filename: KR4d0586_003-SBCK.yaml, hash: 'sha256:923aea14e37e18752062bee37d1e38e5dd12cc5e8ef60627f2d458f306e0e315'}
+  - {seq: 4, filename: KR4d0586_004-SBCK.yaml, hash: 'sha256:8ea583c85fe74d588815c20e310d26f432fb86b42067095b5f0c371d86a777ac'}
+  - {seq: 5, filename: KR4d0586_005-SBCK.yaml, hash: 'sha256:25dc64e0324c72ffd737aa549b23fcafe99e3e13c49dcbf68a4c1f9fcfd8910d'}
+  - {seq: 6, filename: KR4d0586_006-SBCK.yaml, hash: 'sha256:5174e39acf197b816e7439a26f398370973839d0c9d76b25af8a4b02675e9537'}
+  - {seq: 7, filename: KR4d0586_007-SBCK.yaml, hash: 'sha256:18227f88712d522b0d41b5ad1d19338ec7f82a7e021cb5bd0ee3bc024bfc2c18'}
+  - {seq: 8, filename: KR4d0586_008-SBCK.yaml, hash: 'sha256:b9d75791f77ec7f6ff28ba92af62d53b7cbbade881eed7081660b6ca2688595b'}
+  - {seq: 9, filename: KR4d0586_009-SBCK.yaml, hash: 'sha256:3f61132ba1b89de0990a86183c772117be65d9efeeca95ed5715ae068be2db10'}
+  - {seq: 10, filename: KR4d0586_010-SBCK.yaml, hash: 'sha256:e8ef226e4943bd19f4c21a64b55e445ce946e86e5cafd5086f619e22e8b16598'}
+  - {seq: 11, filename: KR4d0586_011-SBCK.yaml, hash: 'sha256:9686843b749a9b74ab03140a3bed15e8dce2ef5c4a0d2a7008ab5a85b86107a6'}
+  - {seq: 12, filename: KR4d0586_012-SBCK.yaml, hash: 'sha256:09c2d2253856529357a9e7c71c6841c878c0bc4cdced4851575e70308d4896e9'}
+  - {seq: 13, filename: KR4d0586_013-SBCK.yaml, hash: 'sha256:e7b3d48fe060974e8cf746687bbceb873f59a85d3a8f44fa2ea68f5139839e7b'}
+  - {seq: 14, filename: KR4d0586_014-SBCK.yaml, hash: 'sha256:1d13ef89669cb626f64ed942f0032cf3a7b00ab5c5e6338fef59f7a97372eec1'}
+  - {seq: 15, filename: KR4d0586_015-SBCK.yaml, hash: 'sha256:4593b22d9b2e8878498fa2e359c11388f1ce52712704fa16727ef63fc6964a14'}
+  - {seq: 16, filename: KR4d0586_016-SBCK.yaml, hash: 'sha256:25d10370ccab960ea897df4c22971378b783a12afc5da1558ada0774ef1daf07'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0586_000-SBCK.markers.yaml, hash: 'sha256:fee2df88f2a1afa06a05f0b2f3f7978887a2741e9df4f07bd9e97b8f90ee8a9e'}
+  - {seq: 1, role: markers, filename: assets/KR4d0586_001-SBCK.markers.yaml, hash: 'sha256:c261c6e44271e58d2edd51716b7d94ed29d809019a4e45bef38b6f3a69888723'}
+  - {seq: 2, role: markers, filename: assets/KR4d0586_002-SBCK.markers.yaml, hash: 'sha256:ff8fe059b6f6d0ea4ae08eda10c651c656a3d0a1f411516af9446de305baf4f2'}
+  - {seq: 3, role: markers, filename: assets/KR4d0586_003-SBCK.markers.yaml, hash: 'sha256:257fe64a34e34ddb9c4456ad79d19a60f112b195b67fc710712f65fef77a6ec6'}
+  - {seq: 4, role: markers, filename: assets/KR4d0586_004-SBCK.markers.yaml, hash: 'sha256:2bd123c95f6e4a78f8988ddf991c883c71ebe85c88b8885b25787377d7d62959'}
+  - {seq: 5, role: markers, filename: assets/KR4d0586_005-SBCK.markers.yaml, hash: 'sha256:fc940bba82352d9a472e48a5b9cb01d9c29c1bb160defb8a64a9ac26517cfc47'}
+  - {seq: 6, role: markers, filename: assets/KR4d0586_006-SBCK.markers.yaml, hash: 'sha256:a425e1e1b5c7e6cd8d25cee9a4820968b0b746860f159c95d7ee917917406891'}
+  - {seq: 7, role: markers, filename: assets/KR4d0586_007-SBCK.markers.yaml, hash: 'sha256:c523a92b3ff0bbc4195539eabb7f28edf43b7d796284e89631c839b9a3f3bfab'}
+  - {seq: 8, role: markers, filename: assets/KR4d0586_008-SBCK.markers.yaml, hash: 'sha256:3f6b76255f04581f4858470ed355684c04623a03bd50c7e0a1f34c9a126de77c'}
+  - {seq: 9, role: markers, filename: assets/KR4d0586_009-SBCK.markers.yaml, hash: 'sha256:1af2d6016d5fc7f9a22c3042db7a84da3b82be40595d47c5e84f1a4a3f507ca1'}
+  - {seq: 10, role: markers, filename: assets/KR4d0586_010-SBCK.markers.yaml, hash: 'sha256:32fe4e61e51a11522e4e66e4a3c7d301b7516cc7b2ce6207f0f7364f3f3a0be7'}
+  - {seq: 11, role: markers, filename: assets/KR4d0586_011-SBCK.markers.yaml, hash: 'sha256:5e4c96a0d93198bd3b346ed2e5d2937a1cf8c91a7e0b5882bfa9e0fc580adcd4'}
+  - {seq: 12, role: markers, filename: assets/KR4d0586_012-SBCK.markers.yaml, hash: 'sha256:ebfa72eb3bc22af5f352eaa476c1a6e9f8df7b0ae91a993edcedb19f0afaf192'}
+  - {seq: 13, role: markers, filename: assets/KR4d0586_013-SBCK.markers.yaml, hash: 'sha256:cf93a7c966f84ea754926c99c02b4bb6fc62f87fd1134b4b0ba99c2f21019572'}
+  - {seq: 14, role: markers, filename: assets/KR4d0586_014-SBCK.markers.yaml, hash: 'sha256:11ac09d23abc67de6931bc7b5cfa4fa0e6ae1319a07d2296accb7d1924bdd88b'}
+  - {seq: 15, role: markers, filename: assets/KR4d0586_015-SBCK.markers.yaml, hash: 'sha256:42c851ebb23d13403ce3d3ce5191297ffdc0033e1e460b966dc9f4ea5af16f5c'}
+  - {seq: 16, role: markers, filename: assets/KR4d0586_016-SBCK.markers.yaml, hash: 'sha256:07ab104e6860d98091369ae89c137c92c926d061f55e588344b9f71e21ed1359'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0586_SBCK_000-1a
+    span:
+    - body
+    - 0
+    - 3831
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0586_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 3583
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4d0586_SBCK_002-1a
+    span:
+    - body
+    - 0
+    - 5245
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4d0586_SBCK_003-1a
+    span:
+    - body
+    - 0
+    - 4603
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4d0586_SBCK_004-1a
+    span:
+    - body
+    - 0
+    - 3136
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4d0586_SBCK_005-1a
+    span:
+    - body
+    - 0
+    - 2807
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4d0586_SBCK_006-1a
+    span:
+    - body
+    - 0
+    - 6029
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4d0586_SBCK_007-1a
+    span:
+    - body
+    - 0
+    - 2162
+  label: juan 007
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4d0586_SBCK_008-1a
+    span:
+    - body
+    - 0
+    - 1715
+  label: juan 008
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4d0586_SBCK_009-1a
+    span:
+    - body
+    - 0
+    - 2303
+  label: juan 009
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4d0586_SBCK_010-1a
+    span:
+    - body
+    - 0
+    - 3326
+  label: juan 010
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR4d0586_SBCK_011-1a
+    span:
+    - body
+    - 0
+    - 2123
+  label: juan 011
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR4d0586_SBCK_012-1a
+    span:
+    - body
+    - 0
+    - 802
+  label: juan 012
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR4d0586_SBCK_013-1a
+    span:
+    - body
+    - 0
+    - 786
+  label: juan 013
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR4d0586_SBCK_014-1a
+    span:
+    - body
+    - 0
+    - 1985
+  label: juan 014
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR4d0586_SBCK_015-1a
+    span:
+    - body
+    - 0
+    - 1303
+  label: juan 015
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR4d0586_SBCK_016-1a
+    span:
+    - body
+    - 0
+    - 1298
+  label: juan 016
+  type: section
+  level: 1
+hash: sha256:deada2e78e0f3808fe25c560539930d87b9085a3fdc984ec516888c366f5b602
