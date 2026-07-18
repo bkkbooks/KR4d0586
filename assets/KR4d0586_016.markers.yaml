@@ -69,6 +69,7 @@ markers:
   - {type: indent, offset: 22, content: 　　, id: KR4d0586_krp_016-bkkind5}
   - {type: variant, offset: 22, length: 7, content: 續􅶰集并序陶元, WYG: 補巻一目録荆卿失匕歌補梁毗哭金辭補日飲毋苛辭冰山火突詞月氏王頭飲器歌附張憲和辭附李費和辭附顧}
   - {type: punctuation, offset: 25, content: (, id: KR4d0586_krp_016-bkkpn1}
+  - {type: voice, offset: 25, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 27, content: ), id: KR4d0586_krp_016-bkkpn2}
   - {type: 'kr:newline', offset: 27, content: '
 
@@ -196,6 +197,7 @@ markers:
   - {type: line-break, offset: 253, content: '', id: KR4d0586_SBCK_016-2a04}
   - {type: variant, offset: 254, length: 1, content: 倚, SBCK: 􅀝}
   - {type: punctuation, offset: 261, content: (, id: KR4d0586_krp_016-bkkpn3}
+  - {type: voice, offset: 261, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 263, content: ), id: KR4d0586_krp_016-bkkpn4}
   - {type: 'kr:newline', offset: 263, content: '
 
@@ -809,4 +811,4 @@ markers:
 
       ', id: KR4d0586_krp_016-bkkkrnewl135}
   back: []
-hash: sha256:585fdf363e876315efd91a976823076f4424d96f20234a7d1ee9f7844c43a0e6
+hash: sha256:47ae55a73b1ab41a61a3297956629c63a22e6909a206eb999bc3c5c49073cdbc

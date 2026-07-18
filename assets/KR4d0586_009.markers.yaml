@@ -497,6 +497,7 @@ markers:
   - {type: line-break, offset: 800, content: '', id: KR4d0586_SBCK_009-4a03}
   - {type: indent, offset: 800, content: 　　　, id: KR4d0586_krp_009-bkkind43}
   - {type: punctuation, offset: 803, content: (, id: KR4d0586_krp_009-bkkpn1}
+  - {type: voice, offset: 803, length: 11, name: note, id: n1}
   - {type: variant, offset: 807, length: 1, content: 晋, WYG: 晉}
   - {type: substitution, offset: 807, original: 晋, replacement: 晉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17094}}
   - {type: substitution, offset: 809, original: 㓜, replacement: 幼, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19391}}
@@ -550,6 +551,7 @@ markers:
   - {type: punctuation, offset: 903, content: (, id: KR4d0586_krp_009-bkkpn3}
   - {type: variant, offset: 903, length: 32, content: 沬鄉古朝哥也芳唐女蘿也摽有梅雖傷時之過必待士之求也清塘未然益刺之, WYG: ''}
   - {type: substitution, offset: 903, original: 沬, replacement: 沫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19468}}
+  - {type: voice, offset: 903, length: 32, name: note, id: n2}
   - {type: punctuation, offset: 919, content: /, id: KR4d0586_krp_009-bkkpn4}
   - {type: punctuation, offset: 935, content: ), id: KR4d0586_krp_009-bkkpn5}
   - {type: 'kr:newline', offset: 935, content: '
@@ -572,6 +574,7 @@ markers:
   - {type: line-break, offset: 958, content: '', id: KR4d0586_SBCK_009-4b03}
   - {type: punctuation, offset: 958, content: (, id: KR4d0586_krp_009-bkkpn6}
   - {type: variant, offset: 958, length: 31, content: 竹竿之詩以不見答而思歸然未嘗斥言夫過此其忠厚之情也春波之旨亦然, WYG: ''}
+  - {type: voice, offset: 958, length: 31, name: note, id: n3}
   - {type: punctuation, offset: 974, content: /, id: KR4d0586_krp_009-bkkpn7}
   - {type: punctuation, offset: 989, content: ), id: KR4d0586_krp_009-bkkpn8}
   - {type: 'kr:newline', offset: 989, content: '
@@ -919,6 +922,7 @@ markers:
   - {type: indent, offset: 1535, content: 　　　, id: KR4d0586_krp_009-bkkind74}
   - {type: punctuation, offset: 1536, content: (, id: KR4d0586_krp_009-bkkpn9}
   - {type: variant, offset: 1536, length: 7, content: 日日一本作夜夜, WYG: ''}
+  - {type: voice, offset: 1536, length: 7, name: note, id: n4}
   - {type: punctuation, offset: 1543, content: ), id: KR4d0586_krp_009-bkkpn10}
   - {type: 'kr:newline', offset: 1543, content: '
 
@@ -935,6 +939,7 @@ markers:
   - {type: punctuation, offset: 1569, content: (, id: KR4d0586_krp_009-bkkpn11}
   - {type: variant, offset: 1569, length: 1, content: 効, WYG: 效}
   - {type: substitution, offset: 1569, original: 効, replacement: 效, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17195}}
+  - {type: voice, offset: 1569, length: 5, name: note, id: n5}
   - {type: variant, offset: 1572, length: 1, content: 軆, WYG: 體}
   - {type: substitution, offset: 1572, original: 軆, replacement: 體, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20130}}
   - {type: punctuation, offset: 1574, content: ), id: KR4d0586_krp_009-bkkpn12}
@@ -1181,6 +1186,7 @@ markers:
   - {type: indent, offset: 1934, content: 　　　, id: KR4d0586_krp_009-bkkind91}
   - {type: variant, offset: 1938, length: 2, content: 十首, WYG: ''}
   - {type: punctuation, offset: 1940, content: (, id: KR4d0586_krp_009-bkkpn13}
+  - {type: voice, offset: 1940, length: 5, name: note, id: n6}
   - {type: punctuation, offset: 1945, content: ), id: KR4d0586_krp_009-bkkpn14}
   - {type: 'kr:newline', offset: 1945, content: '
 
@@ -1406,4 +1412,4 @@ markers:
   - {type: variant, offset: 2303, length: 0, content: '', WYG: 首呉下竹枝歌七首春情二首漫興七首冶春口號七首漫成五首春侠雜詞十首燕子辭四首小遊仙二十首海郷竹枝歌四首欽定四庫全書鐵崖古樂府巻十元楊維楨撰西湖竹枝歌}
   - {type: page-break, offset: 2303, content: '', id: KR4d0586_WYG_010-2a}
   back: []
-hash: sha256:d7a028b3e3070a97bce2a7eb9d5491bb646a0a928cec6f11a9cfa7988fd4c0e6
+hash: sha256:65b2189b374045a70131b5dd0b740af5e0cbd5a6875e6077f2d2733cf1c3737a
